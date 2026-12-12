@@ -32,7 +32,7 @@ The course-provided CSVs are required for a full rerun and are kept outside this
 | C | `dataset3.csv`, `testset.csv` | 50 labeled samples per file for training and evaluation, respectively |
 | D | `datasetTV.csv`, `datasetTest.csv` | 8,743 labeled samples for training and validation, and 6,955 unlabeled samples for prediction |
 
-## Contributors
+## Authors
 
 - Katerina Almpani
 - Dimitris Psarras
